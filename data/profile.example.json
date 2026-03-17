@@ -1,0 +1,34 @@
+{
+  "headline": "Your headline — e.g. Data Engineer focused on production data systems",
+  "skills": [
+    "Python",
+    "SQL",
+    "Your skills here"
+  ],
+  "target_roles": [
+    "data engineer",
+    "your target roles here"
+  ],
+  "role_priority": [
+    "data engineer"
+  ],
+  "preferred_locations": [
+    "united states",
+    "remote"
+  ],
+  "preferred_work_arrangements": [
+    "remote",
+    "hybrid",
+    "onsite"
+  ],
+  "visa_requirements": [],
+  "avoid_roles": [
+    "roles you want to filter out"
+  ],
+  "priority_domains": [
+    "your preferred industries"
+  ],
+  "highlighted_projects": [
+    "Your key projects"
+  ]
+}

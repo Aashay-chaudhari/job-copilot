@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Database
+data/job_copilot.db
+
+# Generated artifacts
+artifacts/
+
+# Personal candidate data (contains PII and personal profile)
+data/profile.json
+data/profile_context.md
+data/experience_projects.md
+data/contact_links.md
+data/sources.json
+data/discovery_queries.json
+data/*.pdf
+
+# Claude Code local config
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDF resume in root (personal file, not project code)
+*.pdf
